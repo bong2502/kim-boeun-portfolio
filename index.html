@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<script src="./image-slot.js"></script>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:{{ bgColor }};font-family:'Manrope',sans-serif}
+a{color:{{ accent }};text-decoration:none}
+a:hover{color:{{ accentDark }}}
+::selection{background:{{ accent }};color:#fff}
+@media (max-width:860px){
+  .about-grid{grid-template-columns:1fr!important;gap:32px!important}
+  .work-grid{grid-template-columns:1fr!important;gap:28px!important}
+}
+@media (max-width:640px){
+  .nav-bar{padding:14px 20px!important}
+  .nav-links{display:none!important}
+  .nav-cta{padding:8px 16px!important;font-size:12px!important}
+  .hero-section{padding:0 24px!important}
+  .about-section{padding:72px 24px!important}
+  .work-section{padding:72px 24px!important}
+  .contact-section{padding:80px 24px!important}
+  .footer-bar{flex-direction:column!important;gap:6px!important;text-align:center!important}
+  .timeline-row{grid-template-columns:1fr!important;gap:8px!important}
+  .proj-image{height:220px!important}
+  .contact-btn{padding:14px 22px!important;font-size:14px!important}
+}
+</style>
+</helmet>
+
+<div style="position:relative;color:#1a1814;overflow-x:hidden">
+
+<nav class="nav-bar" style="position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:20px 48px;background:rgba(246,244,239,0.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(0,0,0,0.08)">
+  <a href="#top" style="font-family: 'Space Grotesk',sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.02em; color: #000000">HELLO</a>
+  <div class="nav-links" style="display:flex;align-items:center;gap:36px;font-size:14px;font-weight:500">
+    <a href="#about" style="color:#1a1814">About</a>
+    <a href="#work" style="color:#1a1814">Work</a>
+    <a href="#contact" style="color:#1a1814">Contact</a>
+  </div>
+  <a href="#contact" class="nav-cta" style="background:{{ accent }};color:#fff;padding:10px 20px;border-radius:100px;font-size:13px;font-weight:600;letter-spacing:0.01em">Let's talk</a>
+</nav>
+
+<section id="top" class="hero-section" style="position: relative; min-height: 92vh; display: flex; flex-direction: column; justify-content: center; padding: 0 48px; background-image: {{ gridBg }}; background-size: 44px 44px; background-color: #E7E7E7">
+  <div style="max-width:1180px;margin:0 auto;width:100%">
+    <div style="display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.08em;color:rgba(26,24,20,0.55);margin-bottom:28px">
+      <span style="width:7px;height:7px;border-radius:50%;background:{{ accent }};display:inline-block"></span>
+      PRODUCT DESIGNER · SEOUL
+    </div>
+    <h1 style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(64px,10.5vw,168px);line-height:0.92;letter-spacing:-0.03em;margin:0;color:#171512">BOEUN
+    <br>KIM</h1>
+    <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:32px;margin-top:32px;border-top:1px solid rgba(0,0,0,0.12);padding-top:28px">
+      <p style="max-width:560px;font-size:19px;line-height:1.55;color:rgba(26,24,20,0.72);margin:0">
+        6년차 UX/UI 디자이너. 복잡한 문제를 명확한 화면으로 바꾸는 일을 합니다.
+        리서치부터 디자인 시스템, 프로토타입까지 제품의 처음과 끝을 함께합니다.
+      </p>
+      <div style="display:flex;gap:40px">
+        <div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-size:36px;font-weight:700">6</div>
+          <div style="font-size:12px;color:rgba(26,24,20,0.55);font-family:'JetBrains Mono',monospace">YEARS</div>
+        </div>
+        <div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-size:36px;font-weight:700">30+</div>
+          <div style="font-size:12px;color:rgba(26,24,20,0.55);font-family:'JetBrains Mono',monospace">PROJECTS</div>
+        </div>
+        <div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-size:36px;font-weight:700">4</div>
+          <div style="font-size:12px;color:rgba(26,24,20,0.55);font-family:'JetBrains Mono',monospace">0→1 LAUNCHES</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about-section" style="background:#171512;color:#f6f4ef;padding:120px 48px">
+  <div style="max-width:1180px;margin:0 auto">
+    <div class="about-grid" style="display:grid;grid-template-columns:280px 1fr;gap:64px">
+      <div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.1em;color:{{ accent }};margin-bottom:12px">01 · ABOUT</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-size:40px;font-weight:700;line-height:1.1;margin:0;letter-spacing:-0.01em">경력 요약</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:28px">
+          <sc-for list="{{ skills }}" as="skill" hint-placeholder-count="6">
+            <span style="border:1px solid rgba(246,244,239,0.25);border-radius:100px;padding:7px 14px;font-size:12px;font-family:'JetBrains Mono',monospace;color:rgba(246,244,239,0.85)">{{ skill }}</span>
+          </sc-for>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:0">
+        <sc-for list="{{ timeline }}" as="role" hint-placeholder-count="3">
+          <div class="timeline-row" style="display:grid;grid-template-columns:140px 1fr;gap:24px;padding:28px 0;border-top:1px solid rgba(246,244,239,0.14)">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:13px;color:rgba(246,244,239,0.5)">{{ role.period }}</div>
+            <div>
+              <div style="font-size:20px;font-weight:600;font-family:'Space Grotesk',sans-serif">{{ role.title }}</div>
+              <div style="color:{{ accent }};font-weight:500;margin-top:2px;font-size:14px">{{ role.company }}</div>
+              <p style="font-size:15px;line-height:1.6;color:rgba(246,244,239,0.65);margin:10px 0 0;max-width:560px">{{ role.desc }}</p>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="work-section" style="padding:120px 48px;background:{{ bgColor }}">
+  <div style="max-width:1180px;margin:0 auto">
+    <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:64px;flex-wrap:wrap;gap:16px">
+      <div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.1em;color:{{ accent }};margin-bottom:12px">02 · SELECTED WORK</div>
+        <h2 style="font-family:'Space Grotesk',sans-serif;font-size:40px;font-weight:700;margin:0;letter-spacing:-0.01em">프로젝트</h2>
+      </div>
+      <p style="max-width:420px;font-size:15px;color:rgba(26,24,20,0.6);margin:0">
+        4개의 대표 프로젝트를 소개합니다. 각 케이스에는 문제, 과정, 결과가 담겨 있습니다.
+      </p>
+    </div>
+
+    <div class="work-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:40px">
+      <sc-for list="{{ projects }}" as="proj" hint-placeholder-count="4">
+        <a href="#contact" style="display:block;text-decoration:none;color:#1a1814">
+          <div style="border-radius:4px;overflow:hidden;background:#eae7e0;margin-bottom:20px">
+            <image-slot id="{{ proj.slotId }}" class="proj-image" shape="rect" style="width:100%;height:320px" placeholder="{{ proj.imgHint }}" src="{{ proj.imgSrc }}" credit="{{ proj.imgCredit }}" credit-href="{{ proj.imgCreditHref }}"></image-slot>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">
+            <h3 style="font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:600;margin:0">{{ proj.title }}</h3>
+            <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:rgba(26,24,20,0.45)">{{ proj.year }}</span>
+          </div>
+          <div style="display:flex;gap:8px;margin-bottom:10px">
+            <sc-for list="{{ proj.tags }}" as="tag" hint-placeholder-count="2">
+              <span style="font-size:12px;font-family:'JetBrains Mono',monospace;color:{{ accentDark }};background:{{ accentSoft }};padding:4px 10px;border-radius:100px">{{ tag }}</span>
+            </sc-for>
+          </div>
+          <p style="font-size:15px;line-height:1.6;color:rgba(26,24,20,0.65);margin:0;max-width:480px">{{ proj.desc }}</p>
+        </a>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section" style="background:{{ accent }};padding:140px 48px;position:relative;overflow:hidden">
+  <div style="max-width:1180px;margin:0 auto;position:relative;z-index:1">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.1em;color:rgba(255,255,255,0.75);margin-bottom:20px">03 · CONTACT</div>
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-size:clamp(40px,7vw,88px);font-weight:700;line-height:1.02;letter-spacing:-0.02em;color:#fff;margin:0 0 40px;max-width:900px">
+      새로운 프로젝트를<br>함께 만들어요.
+    </h2>
+    <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center">
+      <a href="mailto:boeun.kim@example.com" class="contact-btn" style="background:#171512;color:#fff;padding:16px 32px;border-radius:100px;font-weight:600;font-size:15px">boeun.kim@example.com</a>
+      <a href="#" class="contact-btn" style="border:1px solid rgba(255,255,255,0.4);color:#fff;padding:16px 32px;border-radius:100px;font-weight:600;font-size:15px">LinkedIn</a>
+      <a href="#" class="contact-btn" style="border:1px solid rgba(255,255,255,0.4);color:#fff;padding:16px 32px;border-radius:100px;font-weight:600;font-size:15px">Behance</a>
+    </div>
+  </div>
+  <div style="position:absolute;bottom:-40px;left:0;right:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(72px,20vw,220px);line-height:1;color:rgba(255,255,255,0.08);white-space:nowrap;letter-spacing:-0.02em;pointer-events:none;z-index:0">
+    KIM BOEUN KIM BOEUN
+  </div>
+</section>
+
+<footer class="footer-bar" style="background:#171512;color:rgba(246,244,239,0.5);padding:24px 48px;display:flex;justify-content:space-between;font-size:13px;font-family:'JetBrains Mono',monospace">
+  <span>© 2026 KIM BOEUN</span>
+  <span>PRODUCT DESIGNER</span>
+</footer>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;: {&quot;width&quot;: 1440}, &quot;accentColor&quot;: {&quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#e8622f&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;#e8622f&quot;, &quot;#2b6cf6&quot;, &quot;#1a8f5f&quot;, &quot;#c23b6b&quot;]}, &quot;showGrid&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const accent = this.props.accentColor ?? '#e8622f';
+    const accentDark = 'oklch(from ' + accent + ' calc(l - 0.14) c h)';
+    const accentSoft = 'oklch(from ' + accent + ' 0.95 calc(c * 0.35) h)';
+    const showGrid = this.props.showGrid ?? true;
+    const gridBg = showGrid
+      ? 'linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px)'
+      : 'none';
+
+    return {
+      accent,
+      accentDark,
+      accentSoft,
+      bgColor: '#f6f4ef',
+      gridBg,
+      skills: ['User Research', 'UI Design', 'Design Systems', 'Prototyping', 'Interaction Design', 'Usability Testing'],
+      timeline: [
+        { period: '2023—현재', title: 'BREX', company: '[현 직장명]', desc: '핵심 프로덕트의 디자인 시스템을 구축하고 신규 기능 0→1 런칭을 리드했습니다.' },
+        { period: '2020—2023', title: 'Product Designer', company: '[이전 직장명 A]', desc: '모바일 앱 리디자인을 통해 온보딩 완료율을 개선하고 크로스펑셔널 협업을 주도했습니다.' },
+        { period: '2019—2020', title: 'UI/UX Designer', company: '[이전 직장명 B]', desc: '웹/앱 전반의 UI 가이드라인을 정립하고 다수의 클라이언트 프로젝트를 진행했습니다.' },
+      ],
+      projects: [
+        { slotId: 'proj-1', imgHint: 'PROJECT 01 COVER', title: '[프로젝트명 01]', year: '2025', tags: ['Mobile App', '0→1'], desc: '문제 정의부터 출시까지 진행한 신규 서비스 디자인 케이스입니다.', imgSrc: 'https://images.unsplash.com/photo-1581287053822-fd7bf4f4bfec?auto=format&fit=crop&w=1200&q=80', imgCredit: 'Photo by charlesdeluvio on Unsplash', imgCreditHref: 'https://unsplash.com/@charlesdeluvio' },
+        { slotId: 'proj-2', imgHint: 'PROJECT 02 COVER', title: '[프로젝트명 02]', year: '2024', tags: ['Design System'], desc: '팀 전체가 사용하는 디자인 시스템을 설계하고 정착시킨 프로젝트입니다.', imgSrc: 'https://images.unsplash.com/photo-1541462608143-67571c6738dd?auto=format&fit=crop&w=1200&q=80', imgCredit: 'Photo by UX Store on Unsplash', imgCreditHref: 'https://unsplash.com/@uxstore' },
+        { slotId: 'proj-3', imgHint: 'PROJECT 03 COVER', title: '[프로젝트명 03]', year: '2023', tags: ['Web', 'Redesign'], desc: '핵심 지표 개선을 목표로 한 대규모 웹 리디자인 프로젝트입니다.', imgSrc: 'https://images.unsplash.com/photo-1676272682018-b1435bad1cf0?auto=format&fit=crop&w=1200&q=80', imgCredit: 'Photo by Rolf van Root on Unsplash', imgCreditHref: 'https://unsplash.com/@freshvanroot' },
+        { slotId: 'proj-4', imgHint: 'PROJECT 04 COVER', title: '[프로젝트명 04]', year: '2022', tags: ['B2B SaaS'], desc: '복잡한 워크플로우를 단순화한 B2B 대시보드 디자인 사례입니다.', imgSrc: 'https://images.unsplash.com/photo-1633250391894-397930e3f5f2?auto=format&fit=crop&w=1200&q=80', imgCredit: 'Photo by Fahim Muntashir on Unsplash', imgCreditHref: 'https://unsplash.com/@f12r' },
+      ],
+    };
+  }
+}
+
+</script>
+</body>
+</html>
